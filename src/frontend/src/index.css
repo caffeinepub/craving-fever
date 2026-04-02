@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka+One&family=Baloo+2:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 1rem;
+
+    /* Gen-Z Craving Fever Palette */
+    /* Background: light gray #F5F6FA */
+    --background: 0.971 0.006 264.5;
+    /* Foreground: near-black #0B0B0F */
+    --foreground: 0.09 0.012 264.5;
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.09 0.012 264.5;
+    /* Popover */
+    --popover: 1 0 0;
+    --popover-foreground: 0.09 0.012 264.5;
+    /* Primary: dark navy #0E1633 */
+    --primary: 0.165 0.055 264.5;
+    --primary-foreground: 0.98 0 0;
+    /* Secondary: light surface */
+    --secondary: 0.955 0.01 264.5;
+    --secondary-foreground: 0.165 0.055 264.5;
+    /* Muted */
+    --muted: 0.945 0.008 264.5;
+    --muted-foreground: 0.45 0.02 264.5;
+    /* Accent: neon cyan #42C9FF */
+    --accent: 0.78 0.12 210;
+    --accent-foreground: 0.09 0.012 264.5;
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border: #E7E9F2 */
+    --border: 0.92 0.01 264.5;
+    --input: 0.92 0.01 264.5;
+    --ring: 0.78 0.12 210;
+
+    /* Custom craving palette */
+    --craving-pink: 0.65 0.22 340;
+    --craving-yellow: 0.82 0.16 88;
+    --craving-purple: 0.55 0.2 290;
+    --craving-teal: 0.72 0.14 180;
+    --craving-cyan: 0.78 0.12 210;
+    --craving-navy: 0.165 0.055 264.5;
+
+    /* Story card fills */
+    --story-pink: 0.65 0.22 340;
+    --story-yellow: 0.82 0.16 88;
+    --story-purple: 0.55 0.2 290;
+    --story-teal: 0.72 0.14 180;
+
+    /* Charts */
+    --chart-1: 0.65 0.22 340;
+    --chart-2: 0.78 0.12 210;
+    --chart-3: 0.55 0.2 290;
+    --chart-4: 0.82 0.16 88;
+    --chart-5: 0.72 0.14 180;
+
+    /* Sidebar */
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.09 0.012 264.5;
+    --sidebar-primary: 0.165 0.055 264.5;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.945 0.008 264.5;
+    --sidebar-accent-foreground: 0.09 0.012 264.5;
+    --sidebar-border: 0.92 0.01 264.5;
+    --sidebar-ring: 0.78 0.12 210;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Fredoka One", "Baloo 2", cursive;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Fredoka One", "Baloo 2", cursive;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      #f7d9a6 0%,
+      #f49ac6 35%,
+      #b9a7ff 68%,
+      #66d9ff 100%
+    );
+  }
+
+  .neon-glow {
+    box-shadow: 0 0 15px oklch(0.78 0.12 210 / 0.4), 0 0 30px
+      oklch(0.78 0.12 210 / 0.2);
+  }
+
+  .neon-glow-pink {
+    box-shadow: 0 0 15px oklch(0.65 0.22 340 / 0.4), 0 0 30px
+      oklch(0.65 0.22 340 / 0.2);
+  }
+
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px oklch(0 0 0 / 0.12);
+  }
+
+  .scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
